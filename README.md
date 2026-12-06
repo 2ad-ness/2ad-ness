@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![GitHub Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=2ad-ness&theme=tokyonight)](https://github.com/2ad-ness)
+
 <!--
 **2ad-ness/2ad-ness** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
